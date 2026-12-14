@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Sunchipp Studio — Animation, gaming, original music and creative digital experiences.">
+
+    <title>Sunchipp Studio | Animation, Gaming & Music</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- =================================
+         HEADER SECTION
+    ================================== -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <!-- LOGO -->
+            <a href="#home" class="logo">
+                sunchipp<span>®</span>
+                <small>CREATIVE STUDIO</small>
+            </a>
+
+            <!-- NAVIGATION -->
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="work.html">Work</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+            <!-- CONTACT BUTTON -->
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sunchipp986@gmail.com" class="header-btn">
+                Let's Talk <span>↗</span>
+            </a>
+
+            <!-- MOBILE MENU -->
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="navMenu"
+                type="button">
+
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =================================
+         HERO SECTION
+    ================================== -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-container">
+
+            <!-- LEFT COLUMN -->
+            <div class="hero-content">
+
+                <!-- TOP BADGE -->
+                <div class="hero-tag">
+
+                    <span class="tag-dot"></span>
+
+                    ANIMATION • GAMES • MUSIC
+
+                </div>
+
+
+                <!-- MAIN HEADLINE -->
+                <h1>
+
+                    ANIMATION.<br>
+
+                    <span class="highlight">GAMING.</span><br>
+
+                    ORIGINAL<br>
+
+                    SOUND<span class="orange-dot">.</span>
+
+                </h1>
+
+
+                <!-- DESCRIPTION -->
+                <p class="hero-description">
+
+                    One creator, three channels. Explore custom
+                    tracks, 3D worlds, and high-energy soundtracks
+                    under one roof.
+
+                </p>
+
+
+                <!-- HERO BUTTONS -->
+                <div class="hero-buttons">
+
+                    <a href="work.html" class="btn-primary">
+                        Explore Channels <span>↗</span>
+                    </a>
+
+                    <a href="https://www.youtube.com/@SunchippRadio" class="btn-secondary">
+                        Watch &amp; Listen <span>↗</span>
+                    </a>
+
+                </div>
+
+
+                <!-- BOTTOM INFORMATION -->
+                <div class="hero-bottom">
+
+                    <span>ONE CREATOR. THREE CHANNELS.</span>
+
+                    <span>SCROLL TO EXPLORE ↓</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT COLUMN -->
+            <div class="hero-visual">
+
+                <!-- PURPLE GLOW -->
+                <div class="sun-glow"></div>
+
+
+                <!-- SUNBOT IMAGE -->
+<img src="sunbot.png" alt="Sunbot character" class="sunbot-image floating-animation">
+
+
+                </div>
+
+
+                <!-- FLOATING BADGES -->
+                <div class="floating-text floating-one">
+                    3D • MODS • AUDIO
+                </div>
+
+                <div class="floating-text floating-two">
+                    NEW RELEASES
+                </div>
+
+
+                <!-- DECORATIVE STARS -->
+                <div class="hero-star star-one">✳</div>
+
+                <div class="hero-star star-two">✦</div>
+
+                <div class="hero-star star-three">✳</div>
+
+
+                <!-- VISUAL CAPTION -->
+                <div class="visual-caption">
+
+                    <span>01 / 03</span>
+
+                    <span>CREATE. PLAY. LISTEN.</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             MOVING PURPLE MARQUEE
+        ================================== -->
+
+        <div class="marquee">
+
+            <div class="marquee-track">
+
+                <span>
+                    ANIMATION ✳ GAMING ✳ ORIGINAL MUSIC ✳
+                </span>
+
+                <span>
+                    ANIMATION ✳ GAMING ✳ ORIGINAL MUSIC ✳
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         MOBILE NAVIGATION SCRIPT
+    ================================== -->
+
+    <script>
+
+        const menuToggle = document.getElementById("menuToggle");
+
+        const navMenu = document.getElementById("navMenu");
+
+
+        menuToggle.addEventListener("click", function () {
+
+            const isOpen = navMenu.classList.toggle("active");
+
+            menuToggle.classList.toggle("active", isOpen);
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation" : "Open navigation"
+            );
+
+        });
+
+
+        navMenu.querySelectorAll("a").forEach(function (link) {
+
+            link.addEventListener("click", function () {
+
+                navMenu.classList.remove("active");
+
+                menuToggle.classList.remove("active");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.setAttribute("aria-label", "Open navigation");
+
+            });
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>

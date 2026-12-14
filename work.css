@@ -1,0 +1,1378 @@
+css
+/* ==================================================
+   SUNCHIPP STUDIO
+   FEATURED WORK PAGE
+================================================== */
+
+
+/* ==================================================
+   1. GENERAL SETTINGS
+================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+
+    background: #0d0d0d;
+
+    color: #ffffff;
+
+    overflow-x: hidden;
+}
+
+
+/* ==================================================
+   2. HEADER
+================================================== */
+
+.header {
+    width: 100%;
+    height: 90px;
+
+    background: #0d0d0d;
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+}
+
+
+.container {
+    max-width: 1400px;
+
+    width: 90%;
+
+    height: 100%;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* ==================================================
+   3. LOGO
+================================================== */
+
+.logo {
+    text-decoration: none;
+
+    color: #9800F8;
+
+    font-size: 32px;
+
+    font-weight: 800;
+
+    letter-spacing: -2px;
+
+    line-height: 1;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.logo span {
+    color: #ffffff;
+
+    font-size: 13px;
+
+    letter-spacing: 0;
+}
+
+
+.logo small {
+    color: #999999;
+
+    font-size: 9px;
+
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    margin-top: 7px;
+}
+
+
+/* ==================================================
+   4. NAVIGATION
+================================================== */
+
+.nav-menu {
+    display: flex;
+
+    align-items: center;
+
+    gap: 40px;
+}
+
+
+.nav-menu a {
+    position: relative;
+
+    color: #cccccc;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    transition: 0.3s ease;
+}
+
+
+.nav-menu a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -7px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: #9800F8;
+
+    transition: width 0.3s ease;
+}
+
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #9800F8;
+}
+
+
+.nav-menu a:hover::after,
+.nav-menu a.active::after {
+    width: 100%;
+}
+
+
+/* ==================================================
+   5. HEADER BUTTON
+================================================== */
+
+.header-btn {
+    background: #9800F8;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    padding: 13px 23px;
+
+    border-radius: 50px;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    transition: 0.3s ease;
+}
+
+
+.header-btn span {
+    margin-left: 8px;
+
+    font-size: 16px;
+}
+
+
+.header-btn:hover {
+    background: #7600C5;
+
+    transform: translateY(-3px);
+}
+
+
+/* ==================================================
+   6. MOBILE MENU
+================================================== */
+
+.menu-toggle {
+    display: none;
+
+    background: none;
+
+    border: none;
+
+    cursor: pointer;
+
+    padding: 8px;
+}
+
+
+.menu-toggle span {
+    display: block;
+
+    width: 27px;
+
+    height: 2px;
+
+    background: #9800F8;
+
+    margin: 6px 0;
+
+    transition: 0.3s ease;
+}
+
+
+/* ==================================================
+   7. WORK SECTION
+================================================== */
+
+.work-section {
+    width: 100%;
+
+    min-height: calc(100vh - 90px);
+
+    background: #0d0d0d;
+
+    padding: 100px 0 120px;
+}
+
+
+.work-container {
+    max-width: 1400px;
+
+    width: 90%;
+
+    margin: auto;
+}
+
+
+/* ==================================================
+   8. WORK HEADING
+================================================== */
+
+.work-heading {
+    margin-bottom: 65px;
+}
+
+
+/* PILL BADGE */
+
+.work-tag {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #aaaaaa;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    border: 1px solid #383838;
+
+    border-radius: 50px;
+
+    padding: 10px 17px;
+
+    margin-bottom: 28px;
+}
+
+
+/* PURPLE STATUS DOT */
+
+.tag-dot {
+    width: 8px;
+
+    height: 8px;
+
+    background: #9800F8;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px #9800F8;
+}
+
+
+/* MAIN HEADING */
+
+.work-heading h1 {
+    color: #ffffff;
+
+    font-size: clamp(45px, 6vw, 85px);
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    letter-spacing: -5px;
+
+    margin-bottom: 22px;
+}
+
+
+/* PURPLE WORK TEXT */
+
+.work-heading h1 span {
+    color: #9800F8;
+}
+
+
+/* DESCRIPTION */
+
+.work-description {
+    max-width: 550px;
+
+    color: #999999;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    font-weight: 400;
+}
+
+
+/* ==================================================
+   9. VIDEO GRID
+================================================== */
+
+.video-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    align-items: stretch;
+}
+
+
+/* ==================================================
+   10. VIDEO CARDS
+================================================== */
+
+.video-card {
+    background: #141414;
+
+    border: 1px solid #292929;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    transition: all 0.35s ease;
+
+    position: relative;
+}
+
+
+/* PURPLE HOVER EFFECT */
+
+.video-card:hover {
+    border-color: #9800F8;
+
+    transform: translateY(-7px);
+
+    box-shadow: 0 15px 45px rgba(152, 0, 248, 0.13);
+}
+
+
+/* ==================================================
+   11. VIDEO EMBED
+================================================== */
+
+.video-wrapper {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    background: #141414;
+
+    overflow: hidden;
+}
+
+
+.video-wrapper iframe {
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    border: none;
+
+    display: block;
+}
+
+
+/* ==================================================
+   12. TABLET RESPONSIVENESS
+================================================== */
+
+@media (max-width: 1000px) {
+
+    .video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    .work-heading {
+        margin-bottom: 50px;
+    }
+
+}
+
+
+/* ==================================================
+   13. MOBILE HEADER
+================================================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        height: 75px;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    .nav-menu {
+        position: absolute;
+
+        top: 75px;
+
+        left: 0;
+
+        width: 100%;
+
+        background: #161616;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 30px;
+
+        max-height: 0;
+
+        overflow: hidden;
+
+        padding: 0;
+
+        transition:
+            max-height 0.4s ease,
+            padding 0.4s ease;
+    }
+
+
+    .nav-menu.active {
+        max-height: 350px;
+
+        padding: 35px 0;
+
+        border-bottom: 1px solid #333333;
+    }
+
+
+    .header-btn {
+        margin-left: auto;
+
+        margin-right: 15px;
+
+        padding: 10px 16px;
+
+        font-size: 11px;
+    }
+
+
+    .menu-toggle {
+        display: block;
+    }
+
+
+    .menu-toggle.active span:first-child {
+        transform: translateY(4px) rotate(45deg);
+    }
+
+
+    .menu-toggle.active span:last-child {
+        transform: translateY(-4px) rotate(-45deg);
+    }
+
+}
+
+
+/* ==================================================
+   14. SMALL MOBILE SCREENS
+================================================== */
+
+@media (max-width: 600px) {
+
+    .work-section {
+        padding: 75px 0 85px;
+    }
+
+
+    .work-container {
+        width: 90%;
+    }
+
+
+    .work-heading {
+        margin-bottom: 40px;
+    }
+
+
+    .work-heading h1 {
+        font-size: clamp(40px, 10vw, 60px);
+
+        letter-spacing: -3px;
+    }
+
+
+    .work-tag {
+        font-size: 9px;
+
+        letter-spacing: 1px;
+
+        padding: 10px 13px;
+    }
+
+
+    .work-description {
+        font-size: 14px;
+    }
+
+
+    .video-grid {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+    }
+
+
+    .video-card {
+        border-radius: 13px;
+    }
+
+}
+
+
+/* ==================================================
+   15. EXTRA SMALL SCREENS
+================================================== */
+
+@media (max-width: 380px) {
+
+    .logo {
+        font-size: 23px;
+    }
+
+
+    .header-btn {
+        padding: 9px 12px;
+    }
+
+
+    .work-heading h1 {
+        font-size: 38px;
+
+        letter-spacing: -2px;
+    }
+
+}
+
+
+/* ==================================================
+   16. ACCESSIBILITY - REDUCED MOTION
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+    }
+
+}
+
+/* ==================================================
+   SUNCHIPP STUDIO
+   WORK PAGE HERO SECTION
+================================================== */
+
+
+/* ==================================================
+   1. HERO SECTION
+================================================== */
+
+.work-hero {
+    width: 100%;
+
+    min-height: 650px;
+
+    background: #0d0d0d;
+
+    padding: 65px 0 50px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* ==================================================
+   2. HERO CONTAINER
+================================================== */
+
+.work-hero-container {
+    max-width: 1400px;
+
+    width: 90%;
+
+    min-height: 530px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1.1fr 0.9fr;
+
+    align-items: center;
+
+    gap: 40px;
+}
+
+
+/* ==================================================
+   3. LEFT HERO CONTENT
+================================================== */
+
+.work-hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    animation: workFadeUp 1s ease forwards;
+}
+
+
+/* ==================================================
+   4. HERO BADGE
+================================================== */
+
+.work-hero-tag {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #aaaaaa;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+
+    border: 1px solid #383838;
+
+    border-radius: 50px;
+
+    padding: 10px 17px;
+
+    margin-bottom: 30px;
+}
+
+
+.work-hero-tag .tag-dot {
+    width: 8px;
+
+    height: 8px;
+
+    background: #9800F8;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px #9800F8;
+}
+
+
+/* ==================================================
+   5. MAIN HEADLINE
+================================================== */
+
+.work-hero h1 {
+    color: #ffffff;
+
+    font-size: clamp(55px, 7vw, 95px);
+
+    line-height: 0.95;
+
+    font-weight: 800;
+
+    letter-spacing: -6px;
+
+    margin-bottom: 30px;
+}
+
+
+.work-hero h1 .highlight {
+    color: #9800F8;
+}
+
+
+.work-hero h1 .purple-dot {
+    color: #9800F8;
+}
+
+
+/* ==================================================
+   6. DESCRIPTION
+================================================== */
+
+.work-hero-description {
+    max-width: 460px;
+
+    color: #a5a5a5;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+}
+
+
+/* ==================================================
+   7. HERO BUTTONS
+================================================== */
+
+.work-hero-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+.work-hero-buttons .btn-primary,
+.work-hero-buttons .btn-secondary {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 16px 25px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    transition: all 0.3s ease;
+}
+
+
+.work-hero-buttons .btn-primary {
+    background: #9800F8;
+
+    color: #ffffff;
+
+    box-shadow: 0 0 22px rgba(152, 0, 248, 0.16);
+}
+
+
+.work-hero-buttons .btn-primary:hover {
+    background: #7600C5;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 30px rgba(152, 0, 248, 0.35);
+}
+
+
+.work-hero-buttons .btn-secondary {
+    color: #ffffff;
+
+    border: 1px solid #555555;
+}
+
+
+.work-hero-buttons .btn-secondary:hover {
+    border-color: #9800F8;
+
+    color: #C77AFF;
+
+    transform: translateY(-5px);
+}
+
+
+/* ==================================================
+   8. BOTTOM INFORMATION
+================================================== */
+
+.work-hero-bottom {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    max-width: 490px;
+
+    margin-top: 75px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #333333;
+
+    color: #777777;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* ==================================================
+   9. RIGHT HERO VISUAL
+================================================== */
+
+.work-hero-visual {
+    height: 500px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* ==================================================
+   10. PURPLE BACKGROUND GLOW
+================================================== */
+
+.work-sun-glow {
+    position: absolute;
+
+    width: 400px;
+
+    height: 400px;
+
+    background: #9800F8;
+
+    filter: blur(130px);
+
+    opacity: 0.23;
+
+    border-radius: 50%;
+
+    z-index: 0;
+}
+
+
+/* ==================================================
+   11. SUNBOT IMAGE
+================================================== */
+
+.work-sunbot {
+    position: relative;
+
+    z-index: 1;
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    max-width: 450px;
+
+    max-height: 450px;
+
+    object-fit: contain;
+
+    object-position: center;
+
+    filter:
+        drop-shadow(0 0 20px rgba(152, 0, 248, 0.25))
+        drop-shadow(0 0 45px rgba(152, 0, 248, 0.15));
+}
+
+
+/* ==================================================
+   12. FLOATING ANIMATION
+================================================== */
+
+.floating-animation {
+    animation: workSunbotFloat 5s ease-in-out infinite;
+}
+
+
+@keyframes workSunbotFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+
+}
+
+
+/* ==================================================
+   13. FLOATING BADGES
+================================================== */
+
+.work-floating-text {
+    position: absolute;
+
+    z-index: 3;
+
+    background: #242424;
+
+    color: #ffffff;
+
+    padding: 14px 20px;
+
+    border: 1px solid #444444;
+
+    border-radius: 50px;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+
+.work-floating-one {
+    top: 80px;
+
+    right: 0;
+
+    transform: rotate(8deg);
+}
+
+
+.work-floating-two {
+    bottom: 95px;
+
+    left: -15px;
+
+    transform: rotate(-8deg);
+}
+
+
+/* ==================================================
+   14. DECORATIVE STARS
+================================================== */
+
+.work-star {
+    position: absolute;
+
+    color: #9800F8;
+
+    z-index: 2;
+
+    text-shadow: 0 0 15px rgba(152, 0, 248, 0.65);
+
+    animation: workRotateStar 12s linear infinite;
+}
+
+
+.work-star-one {
+    top: 35px;
+
+    left: 55px;
+
+    font-size: 40px;
+}
+
+
+.work-star-two {
+    top: 180px;
+
+    right: 15px;
+
+    font-size: 30px;
+
+    color: #E34DFF;
+}
+
+
+.work-star-three {
+    bottom: 60px;
+
+    right: 70px;
+
+    font-size: 45px;
+
+    color: #D98BFF;
+}
+
+
+@keyframes workRotateStar {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* ==================================================
+   15. VISUAL CAPTION
+================================================== */
+
+.work-visual-caption {
+    position: absolute;
+
+    bottom: 5px;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #777777;
+
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+
+    z-index: 3;
+}
+
+
+/* ==================================================
+   16. HERO ENTRANCE ANIMATION
+================================================== */
+
+@keyframes workFadeUp {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ==================================================
+   17. TABLET RESPONSIVENESS
+================================================== */
+
+@media (max-width: 900px) {
+
+    .work-hero {
+        padding-top: 75px;
+    }
+
+    .work-hero-container {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+    .work-hero-content {
+        text-align: center;
+    }
+
+    .work-hero-description {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+    .work-hero-buttons {
+        justify-content: center;
+    }
+
+    .work-hero-bottom {
+        margin: 65px auto 0;
+    }
+
+    .work-hero-visual {
+        height: 430px;
+    }
+
+    .work-sunbot {
+        max-width: 380px;
+
+        max-height: 380px;
+    }
+
+    .work-floating-two {
+        left: 5px;
+    }
+
+}
+
+
+/* ==================================================
+   18. MOBILE RESPONSIVENESS
+================================================== */
+
+@media (max-width: 600px) {
+
+    .work-hero {
+        padding-top: 65px;
+    }
+
+    .work-hero h1 {
+        font-size: clamp(43px, 10vw, 65px);
+
+        letter-spacing: -3px;
+
+        line-height: 0.98;
+    }
+
+    .work-hero-tag {
+        font-size: 9px;
+
+        letter-spacing: 1px;
+
+        padding: 10px 13px;
+    }
+
+    .work-hero-description {
+        font-size: 14px;
+    }
+
+    .work-hero-buttons .btn-primary,
+    .work-hero-buttons .btn-secondary {
+        padding: 14px 18px;
+
+        font-size: 11px;
+
+        gap: 10px;
+    }
+
+    .work-hero-bottom {
+        font-size: 8px;
+
+        margin-top: 55px;
+    }
+
+    .work-hero-visual {
+        height: 350px;
+    }
+
+    .work-sun-glow {
+        width: 280px;
+
+        height: 280px;
+
+        filter: blur(100px);
+    }
+
+    .work-sunbot {
+        max-width: 290px;
+
+        max-height: 290px;
+    }
+
+    .work-floating-text {
+        font-size: 8px;
+
+        padding: 10px 13px;
+
+        letter-spacing: 1px;
+    }
+
+    .work-floating-one {
+        top: 35px;
+
+        right: 0;
+    }
+
+    .work-floating-two {
+        bottom: 65px;
+
+        left: 0;
+    }
+
+    .work-star-one {
+        top: 15px;
+
+        left: 15px;
+    }
+
+    .work-visual-caption {
+        font-size: 8px;
+    }
+
+}
+
+
+/* ==================================================
+   19. EXTRA SMALL SCREENS
+================================================== */
+
+@media (max-width: 380px) {
+
+    .work-hero h1 {
+        font-size: 42px;
+
+        letter-spacing: -2px;
+    }
+
+    .work-hero-visual {
+        height: 320px;
+    }
+
+    .work-sunbot {
+        max-width: 260px;
+
+        max-height: 260px;
+    }
+
+}
+
+
+/* ==================================================
+   20. REDUCED MOTION
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .work-hero-content,
+    .work-sunbot,
+    .work-star {
+        animation: none;
+    }
+
+}
+
+
+/* TWITCH CARD - MIDDLE COLUMN */
+
+.twitch-video-card {
+    grid-column: 2;
+    justify-self: stretch;
+}
+
+.twitch-video-link {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #ffffff;
+    background: #141414;
+    transition: 0.3s ease;
+}
+
+.twitch-video-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    text-align: center;
+    padding: 15px;
+}
+
+.twitch-video-content svg {
+    width: 38px;
+    height: 38px;
+    color: #9800F8;
+}
+
+.twitch-video-content h2 {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.twitch-video-content span {
+    background: #9800F8;
+    padding: 11px 20px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.twitch-video-link:hover span {
+    background: #7600C5;
+}
+
+/* ==================================================
+   END OF SUNCHIPP STUDIO WORK PAGE
+================================================== */
